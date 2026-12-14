@@ -1,5 +1,10 @@
 # 📦 neumorphic_glass_navbar
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hegdev2026/neumorphic_glass_navbar/main/doc/demo.gif" alt="neumorphic_glass_navbar demo">
+</p>
+
+
 A beautiful and modern Flutter bottom navigation bar combining neumorphism and glassmorphism (frosted blur). Designed for elegant UI with depth, softness, and a vibrant translucent look that adapts to both light and dark themes.
 
 ## Screenshot
