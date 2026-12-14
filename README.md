@@ -108,12 +108,12 @@ Let’s build something great together!
 
 ## Authors
 
-- [@subshegde](https://www.github.com/subshegde)
+- [@hegdev2026](https://www.github.com/hegdev2026)
 
 
 ## Feedback
 
-If you have any feedback, please reach out to us at subrahmanya460@gmail.com
+If you have any feedback, please reach out to us at hegdev.official@gmail.com
 
 #### My Github
-[![GitHub](https://img.shields.io/badge/-GitHub-black.svg?style=for-the-badge&logo=github&colorB=000000&colorA=333333)](https://github.com/subshegde)
+[![GitHub](https://img.shields.io/badge/-GitHub-black.svg?style=for-the-badge&logo=github&colorB=000000&colorA=333333)](https://github.com/hegdev2026)
